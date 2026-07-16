@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FFmpegCloud.Api/FFmpegCloud.Api.csproj" />
+    <Project Path="src/FFmpegCloud.Application/FFmpegCloud.Application.csproj" />
+    <Project Path="src/FFmpegCloud.Contracts/FFmpegCloud.Contracts.csproj" />
+    <Project Path="src/FFmpegCloud.Domain/FFmpegCloud.Domain.csproj" />
+    <Project Path="src/FFmpegCloud.Infrastructure/FFmpegCloud.Infrastructure.csproj" />
+    <Project Path="src/FFmpegCloud.Shared/FFmpegCloud.Shared.csproj" />
+    <Project Path="src/FFmpegCloud.Worker/FFmpegCloud.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FFmpegCloud.Tests/FFmpegCloud.Tests.csproj" />
+  </Folder>
+</Solution>
